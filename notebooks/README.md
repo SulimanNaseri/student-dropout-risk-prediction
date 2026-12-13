@@ -1,4 +1,4 @@
-Jupyter Notebooks
+# Jupyter Notebooks
 
 This folder contains Jupyter Notebook files used for our project.
 
